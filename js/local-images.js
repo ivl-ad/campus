@@ -40,7 +40,6 @@ window.LOCAL_IMAGES = {
   "https://assets.lanebryant.com/image/upload/LB/102926-header-logo-green.svg": "images/products/lane-3491fe6d32.svg",
   "https://assets.vans.com/images/t_img/c_fill,g_center,f_auto,h_573,e_unsharp_mask:100,w_458/dpr_2.0/v1781130631/VN000EKHFS8-HERO/Crosspath-XC-GORETEX-Shoe-VANS-HERO.png": "images/products/vans-crosspath-c0df7c6242.webp",
   "https://cdn.shopify.com/s/files/1/0471/0885/files/7054-bk_1_lg.webp?v=1770336908": "images/products/zulily-corner-shelf-a81ddd5ded.webp",
-  "https://cdn.shopify.com/s/files/1/0553/4185/products/BGSSUT-AQ.jpg?v=1621463039": "images/products/bent-utensil-a7322f4741.webp",
   "https://cdn.shopify.com/s/files/1/0636/7991/files/SKY11477LRG-1.jpg?v=1784913018": "images/products/bc-ceramic-146391cbdc.webp",
   "https://cdn.shopify.com/s/files/1/0636/7991/files/SKY7226LRG-1.jpg?v=1698696691": "images/products/bc-games-2e5232f598.webp",
   "https://cdn.shopify.com/s/files/1/0640/1409/0461/files/BLACK_DECKER_Drill_and_Driver_plus_59_piece_project_kit..jpg?v=1726492851": "images/products/b-d-tool-set-7022737d8a.webp",
