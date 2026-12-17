@@ -24,7 +24,7 @@
  */
 window.PRODUCTS = [
   {"id": "elah", "name": "Elah", "cat": "personal-lifestyle", "catLabel": "Personal Lifestyle", "merchant": "Elah", "merchantSlug": "elah", "url": "https://www.awin1.com/cread.php?awinmid=131671&awinaffid=3045715", "img": "https://ui.awin.com/images/upload/merchant/profile/131671.png"},
-  {"id": "vital", "name": "Vital Source", "cat": "academic-essentials", "catLabel": "Academic Essentials", "merchant": "Vital Source", "merchantSlug": "vital", "url": "https://www.kqzyfj.com/click-101879885-12912443", "img": "https://www.tqlkg.com/image-101879885-12912443"},
+  {"id": "vital", "name": "VitalSource", "cat": "academic-essentials", "catLabel": "Academic Essentials", "merchant": "VitalSource", "merchantSlug": "vital", "url": "https://www.kqzyfj.com/click-101879885-12912443", "img": "https://www.tqlkg.com/image-101879885-12912443"},
   {"id": "motel6", "name": "Motel 6", "cat": "event-tickets-travel", "catLabel": "Travel & Entertainment", "merchant": "Motel 6", "merchantSlug": "motel6", "url": "https://www.tkqlhce.com/click-101879885-17198208", "img": "https://www.lduhtrp.net/image-101879885-17198208"},
   {"id": "pioneer", "name": "Pioneer", "cat": "dorm-living-essentials", "catLabel": "Dorm & Living Essentials", "merchant": "Pioneer", "merchantSlug": "pioneer", "url": "https://esiinternationalenterprises.sjv.io/c/5891219/4102783/59089", "img": "https://cdn1.impact.com/display-campaign-image/177976.gif"},
   {"id": "teac", "name": "Teac", "cat": "dorm-living-essentials", "catLabel": "Dorm & Living Essentials", "merchant": "TEAC", "merchantSlug": "teac", "url": "https://www.jdoqocy.com/click-101879885-15920115", "img": "https://www.tqlkg.com/image-101879885-15920115"},
