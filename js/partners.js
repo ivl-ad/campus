@@ -27,7 +27,6 @@ window.PARTNERS = [
   {"name": "LivWell", "url": "https://livwellnutrition.pxf.io/R0ozzX", "logo": "https://cdn4.impact.com/display-campaign-image/54126.gif"},
   {"name": "Onemile", "url": "https://onemilebike.sjv.io/5kGRWb", "logo": "https://cdn2.impact.com/display-campaign-image/92447.gif"},
   {"name": "Vegas", "url": "https://vegas.vdvm.net/qWv1Qg", "logo": "https://cdn2.impact.com/display-campaign-image/160137.gif"},
-  {"name": "Hilton", "url": "https://hilton.ijrn.net/jR4PNZ", "logo": "https://cdn3.impact.com/display-campaign-image/37058.gif"},
   {"name": "Travelocity", "url": "https://www.anrdoezrs.net/click-101879885-10395452", "logo": "https://www.tqlkg.com/image-101879885-10395452"},
   {"name": "Blick", "url": "https://www.awin1.com/cread.php?s=4861370&v=88183&q=577484&r=3045715", "logo": "https://a1.awin1.com/ads/awin/88183/imgaffiliate-paintpromo300x2501-1786461609669.png"},
   {"name": "Zulily", "url": "https://click.linksynergy.com/fs-bin/click?id=MdERYhlEo38&offerid=1987947.3&subid=0&type=4", "logo": "https://www.zulily.com/cdn/shop/files/Zulily-Logos_2000x1000_392ef5dc-5aaf-4cf7-a5f5-cf0cbac04b5a.png?v=1754076480&width=110"},
