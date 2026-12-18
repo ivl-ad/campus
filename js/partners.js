@@ -41,4 +41,5 @@ window.PARTNERS = [
   {"name": "Vaio", "url": "https://www.kqzyfj.com/click-101879885-15859093", "logo": "https://www.tqlkg.com/image-101879885-15859093"},
   {"name": "TEAC", "url": "https://www.jdoqocy.com/click-101879885-15920115", "logo": "https://www.tqlkg.com/image-101879885-15920115"},
   {"name": "Pioneer", "url": "https://esiinternationalenterprises.sjv.io/KBbv6z", "logo": "https://cdn1.impact.com/display-campaign-image/177976.gif"},
+  {"name": "eCampus", "url": "https://www.tkqlhce.com/click-101879885-12367569", "logo": "https://www.ftjcfx.com/image-101879885-12367569"},
 ];
