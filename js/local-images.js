@@ -115,6 +115,7 @@ window.LOCAL_IMAGES = {
   "https://www.fragranceshop.com/wp-content/uploads/2024/06/fragranceshop_logo.jpg": "images/products/fragrance-d41c9101a7.webp",
   "https://www.ftjcfx.com/image-101879885-12367569": "images/partners/ecampus-000c3b6eeb.jpg",
   "https://www.huffy.com/media/logo/stores/8/red-huffy-logo.png": "images/products/huffy-b4fd35191e.webp",
+  "https://www.lduhtrp.net/image-101879885-12498666": "images/products/ecampus-ee37b5c1ce.jpg",
   "https://www.lduhtrp.net/image-101879885-15619460": "images/products/vaio-laptops-0130b34b2f.jpg",
   "https://www.lduhtrp.net/image-101879885-17198208": "images/products/motel6-2ee95d7e59.png",
   "https://www.lduhtrp.net/image-101879885-17329254": "images/products/durango-3a6915baf3.jpg",
