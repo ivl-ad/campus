@@ -23,6 +23,7 @@
  *   without asking. See functions/_shared/draft-save.js before changing it.)
  */
 window.PRODUCTS = [
+  {"id": "ecampus", "name": "eCampus", "cat": "academic-essentials", "catLabel": "Academic Essentials", "merchant": "eCampus", "merchantSlug": "ecampus", "url": "https://www.tkqlhce.com/click-101879885-12498666", "img": "https://www.lduhtrp.net/image-101879885-12498666"},
   {"id": "elah", "name": "Elah", "cat": "personal-lifestyle", "catLabel": "Personal Lifestyle", "merchant": "Elah", "merchantSlug": "elah", "url": "https://www.awin1.com/cread.php?awinmid=131671&awinaffid=3045715", "img": "https://ui.awin.com/images/upload/merchant/profile/131671.png"},
   {"id": "vital", "name": "VitalSource", "cat": "academic-essentials", "catLabel": "Academic Essentials", "merchant": "VitalSource", "merchantSlug": "vital", "url": "https://www.kqzyfj.com/click-101879885-12912443", "img": "https://www.tqlkg.com/image-101879885-12912443"},
   {"id": "motel6", "name": "Motel 6", "cat": "event-tickets-travel", "catLabel": "Travel & Entertainment", "merchant": "Motel 6", "merchantSlug": "motel6", "url": "https://www.tkqlhce.com/click-101879885-17198208", "img": "https://www.lduhtrp.net/image-101879885-17198208"},
