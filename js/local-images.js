@@ -113,6 +113,7 @@ window.LOCAL_IMAGES = {
   "https://www.belkin.com/on/demandware.static/Sites-BELKUS-Site/-/default/dw39bf336a/images/brand/belkin_logo_notm.svg": "images/partners/belkin-e0c0f0f7f9.svg",
   "https://www.fanatics.com/content/ws/all/b88152dc-ebb5-4bbb-a3fe-fe3b2f15de08.svg": "images/partners/fanatics-a224d9339a.svg",
   "https://www.fragranceshop.com/wp-content/uploads/2024/06/fragranceshop_logo.jpg": "images/products/fragrance-d41c9101a7.webp",
+  "https://www.ftjcfx.com/image-101879885-12367569": "images/partners/ecampus-000c3b6eeb.jpg",
   "https://www.huffy.com/media/logo/stores/8/red-huffy-logo.png": "images/products/huffy-b4fd35191e.webp",
   "https://www.lduhtrp.net/image-101879885-15619460": "images/products/vaio-laptops-0130b34b2f.jpg",
   "https://www.lduhtrp.net/image-101879885-17198208": "images/products/motel6-2ee95d7e59.png",
