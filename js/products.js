@@ -23,6 +23,7 @@
  *   without asking. See functions/_shared/draft-save.js before changing it.)
  */
 window.PRODUCTS = [
+  {"id": "king-koil", "name": "King Koil", "cat": "dorm-living-essentials", "catLabel": "Dorm & Living Essentials", "merchant": "King Koil", "merchantSlug": "kingkoil", "url": "https://www.awin1.com/cread.php?awinmid=115216&awinaffid=3045715", "img": "https://a1.awin1.com/ads/awin/115216/imgkingkoil_black_queen_blanket_awin-1748629564293.jpg"},
   {"id": "ecampus", "name": "eCampus", "cat": "academic-essentials", "catLabel": "Academic Essentials", "merchant": "eCampus", "merchantSlug": "ecampus", "url": "https://www.tkqlhce.com/click-101879885-12498666", "img": "https://www.lduhtrp.net/image-101879885-12498666"},
   {"id": "elah", "name": "Elah", "cat": "personal-lifestyle", "catLabel": "Personal Lifestyle", "merchant": "Elah", "merchantSlug": "elah", "url": "https://www.awin1.com/cread.php?awinmid=131671&awinaffid=3045715", "img": "https://ui.awin.com/images/upload/merchant/profile/131671.png"},
   {"id": "vital", "name": "VitalSource", "cat": "academic-essentials", "catLabel": "Academic Essentials", "merchant": "VitalSource", "merchantSlug": "vital", "url": "https://www.kqzyfj.com/click-101879885-12912443", "img": "https://www.tqlkg.com/image-101879885-12912443"},
